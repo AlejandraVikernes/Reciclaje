@@ -59,6 +59,34 @@ body.pagina-principal {
     margin-bottom: 25px;
     font-weight: bold;
 }
+.bloques-info-separados {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 25px 0 30px 0;
+}
+.bloque-objetivo {
+    background-color: #172554;
+    border-left: 5px solid #4ade80;
+    padding: 20px;
+    border-radius: 6px;
+    text-align: left;
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+.bloque-objetivo h2,
+.frase-bienvenida h2 {
+    color: #93c5fd;
+    font-size: 1.25rem;
+    margin: 0 0 10px 0;
+    text-align: left;
+}
+.bloque-objetivo p {
+    margin: 0;
+}
+.bloques-info-separados .frase-bienvenida {
+    margin: 0;
+}
 .frase-bienvenida {
     background-color: #1e293b;
     border-left: 5px solid #3b82f6;
